@@ -1,0 +1,23 @@
+{
+  "name": "authenticate-system",
+  "version": "1.0.0",
+  "description": "É um sistema de autenticação completo, igual sistemas reais:",
+  "license": "ISC",
+  "author": "Leandro Bezerra",
+  "type": "module",
+  "main": "o de dados, sessão, layout.",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.0",
+    "bootstrap": "^5.3.8",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.15.3",
+    "sequelize": "^6.37.7"
+  },
+  "keywords": []
+}
